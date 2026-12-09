@@ -1,4 +1,4 @@
-### Hi, I'm Nidhi 👋
+### Hi, I'm Nidhi Sharma👋
 
 **Full-Stack AI Engineer** in Delhi, India. I build agentic AI systems (LangGraph, CrewAI, LlamaIndex, RAG) and the production backends that make them safe to run: auth and RBAC, API keys, verified webhooks and third-party API integrations.
 
